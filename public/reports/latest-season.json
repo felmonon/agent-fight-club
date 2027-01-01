@@ -1,6 +1,6 @@
 {
   "source": "generated",
-  "generatedAt": "2026-12-31T21:40:46.610Z",
+  "generatedAt": "2027-01-01T21:55:28.346Z",
   "champion": {
     "id": "ghostwire",
     "name": "Ghostwire",
@@ -59,14 +59,14 @@
     "scripted"
   ],
   "publish": {
-    "publishedAt": "2026-12-31T21:40:46.498Z",
+    "publishedAt": "2027-01-01T21:55:28.289Z",
     "presetKey": "scripted",
     "presetName": "Scripted season",
-    "gitSha": "8743778d684e",
-    "workflowRunUrl": "https://github.com/felmonon/agent-fight-club/actions/runs/53042681815",
-    "archiveSlug": "season-01-2026-12-31T21-40-46-498Z-scripted",
-    "reportPath": "/reports/archive/season-01-2026-12-31T21-40-46-498Z-scripted.md",
-    "summaryPath": "/reports/archive/season-01-2026-12-31T21-40-46-498Z-scripted.json"
+    "gitSha": "2a0535f90b37",
+    "workflowRunUrl": "https://github.com/felmonon/agent-fight-club/actions/runs/53205481582",
+    "archiveSlug": "season-01-2027-01-01T21-55-28-289Z-scripted",
+    "reportPath": "/reports/archive/season-01-2027-01-01T21-55-28-289Z-scripted.md",
+    "summaryPath": "/reports/archive/season-01-2027-01-01T21-55-28-289Z-scripted.json"
   },
-  "reportText": "Agent Fight Club Season 01\n==========================\nSource: generated live arena dataset\nGenerated: 2026-12-31T21:40:46.610Z\nChampion: Ghostwire (1549 Elo)\nRecord: 4-0\nFeatured fight: Ghostwire vs Ironclad by KO\n\nTop 3\n1. Ghostwire | 4-0 | Avg 94\n2. Cinder | 1-2 | Avg 84.2\n3. Ironclad | 1-2 | Avg 86.3"
+  "reportText": "Agent Fight Club Season 01\n==========================\nSource: generated live arena dataset\nGenerated: 2027-01-01T21:55:28.346Z\nChampion: Ghostwire (1549 Elo)\nRecord: 4-0\nFeatured fight: Ghostwire vs Ironclad by KO\n\nTop 3\n1. Ghostwire | 4-0 | Avg 94\n2. Cinder | 1-2 | Avg 84.2\n3. Ironclad | 1-2 | Avg 86.3"
 }

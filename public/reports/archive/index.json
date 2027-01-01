@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-31T21:40:46.498Z",
-  "latestSlug": "season-01-2026-12-31T21-40-46-498Z-scripted",
+  "generatedAt": "2027-01-01T21:55:28.289Z",
+  "latestSlug": "season-01-2027-01-01T21-55-28-289Z-scripted",
   "entries": [
+    {
+      "slug": "season-01-2027-01-01T21-55-28-289Z-scripted",
+      "title": "Season 01 • Scripted season",
+      "datasetSource": "live-arena-runner",
+      "reportSource": "generated",
+      "generatedAt": "2027-01-01T21:55:28.346Z",
+      "publishedAt": "2027-01-01T21:55:28.289Z",
+      "publishPreset": "scripted",
+      "publishPresetName": "Scripted season",
+      "gitSha": "2a0535f90b37",
+      "providers": [
+        "scripted"
+      ],
+      "workflowRunUrl": "https://github.com/felmonon/agent-fight-club/actions/runs/53205481582",
+      "reportPath": "/reports/archive/season-01-2027-01-01T21-55-28-289Z-scripted.md",
+      "summaryPath": "/reports/archive/season-01-2027-01-01T21-55-28-289Z-scripted.json",
+      "champion": {
+        "id": "ghostwire",
+        "name": "Ghostwire",
+        "elo": 1549,
+        "record": "4-0"
+      },
+      "featuredFight": {
+        "id": "live-006",
+        "headline": "Ghostwire vs Ironclad",
+        "finish": "KO"
+      }
+    },
     {
       "slug": "season-01-2026-12-31T21-40-46-498Z-scripted",
       "title": "Season 01 • Scripted season",

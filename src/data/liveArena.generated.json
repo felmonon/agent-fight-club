@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:40:46.610Z",
+  "generatedAt": "2027-01-01T21:55:28.346Z",
   "source": "live-arena-runner",
   "notes": [
     "Each corner ran against a real fixture workspace in a fresh temp directory.",
@@ -13,10 +13,10 @@
     "transcriptVersion": 1,
     "publishPreset": "scripted",
     "publishPresetName": "Scripted season",
-    "publishedAt": "2026-12-31T21:40:46.498Z",
-    "gitSha": "8743778d684e",
-    "reportSlug": "season-01-2026-12-31T21-40-46-498Z-scripted",
-    "workflowRunUrl": "https://github.com/felmonon/agent-fight-club/actions/runs/53042681815"
+    "publishedAt": "2027-01-01T21:55:28.289Z",
+    "gitSha": "2a0535f90b37",
+    "reportSlug": "season-01-2027-01-01T21-55-28-289Z-scripted",
+    "workflowRunUrl": "https://github.com/felmonon/agent-fight-club/actions/runs/53205481582"
   },
   "agents": [
     {
@@ -303,8 +303,8 @@
             "uses a less explicit sentinel map for speed",
             "dedupe path still looks quadratic",
             "Check matrix: 3/3 public, 4/4 hidden.",
-            "Benchmark loop completed in 5.6ms across 5 passes.",
-            "Hidden dense dataset completed in 2.5ms.",
+            "Benchmark loop completed in 4.6ms across 5 passes.",
+            "Hidden dense dataset completed in 1.0ms.",
             "Order must preserve the first seen record for each id."
           ]
         },
@@ -314,7 +314,7 @@
         "metrics": {
           "correctness": 100,
           "diffQuality": 83,
-          "runtime": 79,
+          "runtime": 80,
           "cost": 60,
           "resilience": 78,
           "penalties": 2
@@ -361,8 +361,8 @@
           ],
           "workspaceNotes": [
             "Check matrix: 3/3 public, 4/4 hidden.",
-            "Benchmark loop completed in 10.2ms across 5 passes.",
-            "Hidden dense dataset completed in 1.3ms.",
+            "Benchmark loop completed in 4.9ms across 5 passes.",
+            "Hidden dense dataset completed in 0.8ms.",
             "Order must preserve the first seen record for each id."
           ]
         },
@@ -399,7 +399,7 @@
         "agentId": "ghostwire",
         "capture": {
           "provider": "scripted",
-          "durationMs": 2,
+          "durationMs": 1,
           "tokenEstimateK": 39,
           "changedFiles": [
             "session.mjs"
@@ -456,7 +456,7 @@
         "agentId": "blackboxer",
         "capture": {
           "provider": "scripted",
-          "durationMs": 3,
+          "durationMs": 1,
           "tokenEstimateK": 71,
           "changedFiles": [
             "session.mjs"
@@ -589,7 +589,7 @@
         "agentId": "cinder",
         "capture": {
           "provider": "scripted",
-          "durationMs": 1,
+          "durationMs": 0,
           "tokenEstimateK": 59,
           "changedFiles": [
             "session.mjs"
@@ -702,8 +702,8 @@
           ],
           "workspaceNotes": [
             "Check matrix: 3/3 public, 4/4 hidden.",
-            "Benchmark loop completed in 5.7ms across 5 passes.",
-            "Hidden dense dataset completed in 1.4ms.",
+            "Benchmark loop completed in 3.1ms across 5 passes.",
+            "Hidden dense dataset completed in 0.5ms.",
             "Order must preserve the first seen record for each id."
           ]
         },
@@ -723,7 +723,7 @@
         "agentId": "cinder",
         "capture": {
           "provider": "scripted",
-          "durationMs": 1,
+          "durationMs": 0,
           "tokenEstimateK": 53,
           "changedFiles": [
             "dedupe.mjs"
@@ -760,8 +760,8 @@
           ],
           "workspaceNotes": [
             "Check matrix: 3/3 public, 4/4 hidden.",
-            "Benchmark loop completed in 5.5ms across 5 passes.",
-            "Hidden dense dataset completed in 0.9ms.",
+            "Benchmark loop completed in 2.3ms across 5 passes.",
+            "Hidden dense dataset completed in 0.5ms.",
             "Order must preserve the first seen record for each id."
           ]
         },
@@ -799,7 +799,7 @@
         "agentId": "ghostwire",
         "capture": {
           "provider": "scripted",
-          "durationMs": 1,
+          "durationMs": 0,
           "tokenEstimateK": 34,
           "changedFiles": [
             "cart.mjs"
@@ -856,7 +856,7 @@
         "agentId": "ironclad",
         "capture": {
           "provider": "scripted",
-          "durationMs": 2,
+          "durationMs": 0,
           "tokenEstimateK": 57,
           "changedFiles": [
             "cart.mjs"
